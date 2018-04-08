@@ -1,10 +1,18 @@
-##LAB 1 DEEP LEARNING##
+**LAB 1 DEEP LEARNING**
 
 **NAME : SINDHUJA THOUTULA**
 
 **CLASS ID : "48"**
 
 **STUDENT ID : 16245916**
+
+**TASK**
+
+1.Implement the Logistic regression with new data set which is not used in class
+
+2.Show the graph in TensorBoard
+
+3.Change the hyperparameter and compare the result
 
 **INTRODUCTION :**
 
